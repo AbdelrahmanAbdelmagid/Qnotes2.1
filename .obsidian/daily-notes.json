@@ -1,0 +1,6 @@
+{
+  "folder": "Daily",
+  "format": "YYYY-MM/ddd DD, MMM YYYY",
+  "template": "Meta/Templates/Daily",
+  "autorun": false
+}

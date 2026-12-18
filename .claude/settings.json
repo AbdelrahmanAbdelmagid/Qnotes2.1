@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Edit(./Daily/**)",
+      "Write(./Daily/**)",
+      "Edit(./Weekly/**)",
+      "Write(./Weekly/**)",
+      "Edit(./Tasks/**)",
+      "Write(./Tasks/**)",
+      "Edit(./Goals/**)",
+      "Edit(./Notes/**)",
+      "Write(./Notes/**)",
+      "Edit(./Projects/**)",
+      "Write(./Projects/**)",
+      "Edit(./Meta/scratch/**)",
+      "Write(./Meta/scratch/**)",
+      "Bash(python3 Meta/scripts/new_note.py:*)",
+      "Bash(python3 Meta/scripts/tasks.py:*)",
+      "Bash(python3 Meta/scripts/gcal_prep.py:*)",
+      "Bash(python3 Meta/scripts/schedule.py:*)"
+    ],
+    "deny": [
+      "Read(./Meta/.ics_url)",
+      "Read(./Meta/.llama_key)",
+      "Read(./.obsidian/**)",
+      "Read(./Attachments/**)",
+      "Read(./.env)",
+      "Edit(./Meta/scripts/**)",
+      "Write(./Meta/scripts/**)",
+      "Edit(./Meta/src/**)",
+      "Write(./Meta/src/**)",
+      "Edit(./Meta/Templates/**)",
+      "Write(./Meta/Templates/**)",
+      "Bash(rm:*)",
+      "Bash(sudo:*)"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Used by ripgrep, which Claude Code's search tools use. Keeps big or old folders out of searches.
+Attachments/
+Reference/
+Archive/
+.obsidian/
+.git/
+Meta/
