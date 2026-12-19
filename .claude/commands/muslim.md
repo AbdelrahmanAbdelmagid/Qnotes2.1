@@ -11,10 +11,10 @@ If the output above starts with `ERROR:`, stop and show me that error. Do NOT gu
 
 Otherwise, update the **Daily note** printed above:
 1. `Read` the Daily note path first.
-2. `Edit` ONLY inside `<!-- plan:begin -->` ... `<!-- plan:end -->` to add or update these prayer times as **plain bullets** (NO `- [ ]` checkboxes):
-   - `### Morning ☀️` → `- **HH:MM** 🕌 Fajr`, `- **HH:MM** 🌅 Sunrise` (if listed), and `- **HH:MM** 🕌 Dhuhr` if before `12:00`
-   - `### Afternoon ☀️` → `- **HH:MM** 🕌 Dhuhr` (if `12:00` or later), `- **HH:MM** 🕌 Asr`
-   - `### Evening 🌆` → `- **HH:MM** 🕌 Maghrib`, `- **HH:MM** 🕌 Isha`
+2. `Edit` ONLY inside `<!-- plan:begin -->` ... `<!-- plan:end -->` to add or update these prayer times as **plain bullets** (NO `- [ ]` checkboxes) in **12-hour format (AM/PM)**:
+   - `### Morning ☀️` → `- **H:MM AM** 🕌 Fajr`, `- **H:MM AM** 🌅 Sunrise` (if listed), and `- **H:MM AM** 🕌 Dhuhr` if before `12:00 PM`
+   - `### Afternoon ☀️` → `- **H:MM PM** 🕌 Dhuhr` (if `12:00 PM` or later), `- **H:MM PM** 🕌 Asr`
+   - `### Evening 🌆` → `- **H:MM PM** 🕌 Maghrib`, `- **H:MM PM** 🕌 Isha`
 3. Keep all other existing bullets inside `<!-- plan:begin -->` ... `<!-- plan:end -->`.
 4. Do NOT touch `## ✅ Habits`, any ` ```tasks ` query block, `<!-- schedule:... -->`, `<!-- focus:... -->`, or `Meta/scratch/blocks.md`.
-5. Finish with a short summary showing the saved 24-hour times, the source URL, and that `/today`, `/tomorrow`, and `/gcal-plan` will leave a 15-minute buffer around them.
+5. Finish with a short summary showing the saved 12-hour times (AM/PM), the source URL, and that `/today`, `/tomorrow`, and `/gcal-plan` will leave a 15-minute buffer around them.

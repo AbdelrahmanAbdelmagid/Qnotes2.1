@@ -7,7 +7,8 @@ Fills the "Schedule" section of that day's note with
 sorted by time, checks for overlaps, and writes the Gemini file Meta/gemini/<date>.md.
 Lines starting with "focus:" in the blocks file fill "Today's focus" (max 3).
 
-Block line format:   🔵 **09:00-10:30** Physics problem set #study      (#study #meal #gym #other)
+Block line format:   🔵 **9:00 AM-10:30 AM** Physics problem set #study      (#study #meal #gym #other)
+Accepts both 12-hour (AM/PM) and 24-hour times; outputs 12-hour format.
 Colours are decided here from the tag, never by the AI.
 """
 import argparse, datetime as dt, json, os, re, sys
@@ -30,7 +31,7 @@ EMOJI_IN_TITLE = os.environ.get("NO_EMOJI") != "1"   # NO_EMOJI=1 removes 🔵/�
 # --------------------------------------------------------------------------------
 FIXED = "📌"
 PRAYER = re.compile(r"\b(pray(?:er|ers)?|salah|salat|fajr|dhuhr|zuhr|duhr|asr|maghrib|isha|ishaa|tahajjud|taraweeh)\b", re.I)
-BLOCK = re.compile(r"^\s*(?:[-*]\s+)?(?:[^\w\s*#]+\s+)?\*\*(\d{1,2}:\d{2})\s*[-\u2013\u2014]\s*(\d{1,2}:\d{2})\*\*\s+(.+?)\s*$")
+BLOCK = re.compile(r"^\s*(?:[-*]\s+)?(?:[^\w\s*#]+\s+)?\*\*(\d{1,2}:\d{2}(?:\s*[AaPp][Mm])?)\s*[-\u2013\u2014]\s*(\d{1,2}:\d{2}(?:\s*[AaPp][Mm])?)\*\*\s+(.+?)\s*$")
 TAG = re.compile(r"\s+#(\w+)\s*$")
 RULES = [
     ("meal",  r"\b(breakfast|lunch|dinner|meal|snack|eat|suhoor|iftar)\b"),
@@ -42,12 +43,33 @@ FOC = re.compile(r"<!-- focus:begin -->.*?<!-- focus:end -->", re.S)
 
 
 def mins(s):
-    h, m = s.split(":")
-    return int(h) * 60 + int(m)
+    s = s.strip()
+    m = re.fullmatch(r"(\d{1,2}):(\d{2})(?:\s*([AaPp][Mm]))?", s)
+    if not m:
+        raise ValueError(f"Bad time: {s}")
+    h, mm, ampm = int(m.group(1)), int(m.group(2)), m.group(3)
+    if not (0 <= mm < 60):
+        raise ValueError(f"Bad minute: {s}")
+    if ampm:
+        if not (1 <= h <= 12):
+            raise ValueError(f"Bad 12h hour: {s}")
+        if ampm.upper() == "AM":
+            h = 0 if h == 12 else h
+        else:
+            h = 12 if h == 12 else h + 12
+    else:
+        if not (0 <= h <= 24) or (h == 24 and mm > 0):
+            raise ValueError(f"Bad 24h hour: {s}")
+    return h * 60 + mm
 
 
 def hm(m):
-    return f"{m // 60:02d}:{m % 60:02d}"
+    if m >= 24 * 60:
+        return "12:00 AM"
+    h, mm = divmod(m, 60)
+    ampm = "AM" if h < 12 else "PM"
+    h12 = h % 12 or 12
+    return f"{h12}:{mm:02d} {ampm}"
 
 
 def classify(title):

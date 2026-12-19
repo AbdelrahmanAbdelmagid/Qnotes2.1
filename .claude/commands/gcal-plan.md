@@ -31,16 +31,16 @@ RULES
    #other (anything else)                                        ⚪
 
 STEP 1. Use the Write tool to create Meta/scratch/blocks.md (replace it if it exists). Up to 3 "focus:" lines first,
-then one block per line, in EXACTLY this format (an example, use the real tasks and times; 24-hour times, bold, normal hyphen):
+then one block per line, in EXACTLY this format (an example, use the real tasks and times; 12-hour times with AM/PM, bold, normal hyphen):
 
 focus: Finish the PHYS111 report intro (due Thursday)
 focus: Revise chapter 4
 focus: Send the lab form
-🟣 **08:00-08:30** Breakfast #meal
-🔵 **09:00-10:30** PHYS111 report intro #study
-🟣 **14:30-15:15** Lunch #meal
-🟣 **18:00-19:00** Gym #gym
-⚪ **21:00-21:15** Plan tomorrow #other
+🟣 **8:00 AM-8:30 AM** Breakfast #meal
+🔵 **9:00 AM-10:30 AM** PHYS111 report intro #study
+🟣 **2:30 PM-3:15 PM** Lunch #meal
+🟣 **6:00 PM-7:00 PM** Gym #gym
+⚪ **9:00 PM-9:15 PM** Plan tomorrow #other
 
 Do NOT write my calendar events in this file; the script adds them.
 
@@ -48,4 +48,4 @@ STEP 2. Run this with the Bash tool (use the TARGET DATE):
 python3 Meta/scripts/schedule.py <TARGET DATE> --blocks Meta/scratch/blocks.md
 
 STEP 3. If the output shows CONFLICT or IGNORED lines, fix blocks.md with Write and run STEP 2 again.
-Then reply with a 5-line summary and the Gemini file path from the output. Do not paste the schedule again. $ARGUMENTS
+Then reply with a 5-line summary (using 12-hour format AM/PM for any times mentioned) and the Gemini file path from the output. Do not paste the schedule again. $ARGUMENTS
