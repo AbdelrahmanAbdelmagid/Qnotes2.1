@@ -28,11 +28,6 @@ tags: [daily]
 - 
 <!-- plan:end -->
 
-## 🗓️ Schedule
-🔵 study · 🟣 meals & gym · ⚪ other · 📌 from my calendar
-<!-- schedule:begin -->
-_No plan yet. In Claude Code run `/today`, `/tomorrow`, or `/gcal-plan`, or in a terminal run `qday`, to fill this section._
-<!-- schedule:end -->
 
 ## ✅ Daily tasks
 <!-- Add NEW tasks only once here:  - [ ] Task description 📅 {{date:YYYY-MM-DD}} ⏫   (⏫ high, 🔼 medium, 🔽 low, [-] canceled) -->
@@ -52,11 +47,29 @@ sort by priority
 ```tasks
 not done
 heading does not include Habits
+heading does not include Task format
 tags do not include #habit
 path does not include Meta/
 sort by due
 sort by priority
 ```
+## ✅ Habits
+<!-- Excluded from every Tasks query via `heading does not include Habits` and from tasks.py. -->
+- [ ] 🚶 Walking
+- [ ] 🕌 Fajr
+- [ ] 📖 Reading Quran
+- [ ] 🕌 Dhuhr
+- [ ] 🕌 Asr
+- [ ] 🕌 Maghrib
+- [ ] 🕌 Isha
+- [ ] 💻 StudyPython
+- [ ] listen to a book
+
+## 🗓️ Schedule
+🔵 study · 🟣 meals & gym · ⚪ other · 📌 from my calendar
+<!-- schedule:begin -->
+_No plan yet. In Claude Code run `/today`, `/tomorrow`, or `/gcal-plan`, or in a terminal run `qday`, to fill this section._
+<!-- schedule:end -->
 
 **Tasks older than 2 weeks**
 ```tasks
@@ -75,17 +88,6 @@ heading does not include Habits
 tags do not include #habit
 ```
 
-## ✅ Habits
-<!-- Excluded from every Tasks query via `heading does not include Habits` and from tasks.py. -->
-- [ ] 🚶 Walking
-- [ ] 🕌 Fajr
-- [ ] 📖 Reading Quran
-- [ ] 🕌 Dhuhr
-- [ ] 🕌 Asr
-- [ ] 🕌 Maghrib
-- [ ] 🕌 Isha
-- [ ] 💻 StudyPython
-- [ ] listen to a book
 
 ## 📅 Weekly goals & tasks
 **Goals**

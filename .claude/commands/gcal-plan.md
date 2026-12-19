@@ -12,6 +12,9 @@ allowed-tools: Read, Write, Bash(python3 Meta/scripts/gcal_prep.py:*), Bash(pyth
 ## My goals and constraints
 @Goals/Goals.md
 
+## Saved prayer times (from /muslim)
+!`test -f Meta/scratch/prayers.md && cat Meta/scratch/prayers.md || echo "(none saved yet — run /muslim)"`
+
 ---
 Plan the TARGET DATE shown above.
 
@@ -19,7 +22,7 @@ RULES
 1. Use ONLY the calendar events listed above. They are all my events; any other time is free. Never invent events.
 2. Never overlap a calendar event. Keep 10 min between blocks. Stay inside my sleep and focus hours from the goals.
 3. At most 3 priorities: OVERDUE and TODAY tasks first, then the earliest due date, each tied to a goal.
-4. NEVER add prayer times or prayer blocks.
+4. If saved prayer times above match TARGET DATE, leave a 15-min gap around each prayer time. Do NOT put prayer blocks into `blocks.md` (they stay out of Google Calendar).
 5. Include breakfast, lunch and dinner, and the gym if my goals list it.
 6. Every block ends with exactly one tag, and starts with its emoji:
    #study (study, homework, reading, labs, reports, research)  🔵

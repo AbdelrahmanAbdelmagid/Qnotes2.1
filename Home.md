@@ -54,6 +54,7 @@ tags do not include #habit
 ```
 
 ## Daily Workflow
+- `/muslim` — fetch Cairo prayer times via local SearXNG MCP (`http://127.0.0.1:8000/mcp`) and plan around them.
 - `/today` & `/tomorrow` — interactive 7-question planner (fills Focus, Morning–Night plan, Schedule, tasks, focus habits, and backup blocks).
 - `/gcal-plan` — quick calendar-based plan + Gemini export (`Meta/gemini/<date>.md`).
 - `/review` — end-of-day check-in (ticks done tasks/habits, marks canceled tasks `[-]`, logs feedback).

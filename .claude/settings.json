@@ -18,7 +18,8 @@
       "Bash(python3 Meta/scripts/new_note.py:*)",
       "Bash(python3 Meta/scripts/tasks.py:*)",
       "Bash(python3 Meta/scripts/gcal_prep.py:*)",
-      "Bash(python3 Meta/scripts/schedule.py:*)"
+      "Bash(python3 Meta/scripts/schedule.py:*)",
+      "Bash(python3 Meta/scripts/prayer_times.py:*)"
     ],
     "deny": [
       "Read(./Meta/.ics_url)",

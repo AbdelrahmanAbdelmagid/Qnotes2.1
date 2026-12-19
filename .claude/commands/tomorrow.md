@@ -14,6 +14,9 @@ allowed-tools: Read, Edit, Write, Bash(python3 Meta/scripts/gcal_prep.py:*), Bas
 ## My goals and constraints
 @Goals/Goals.md
 
+## Saved prayer times (from /muslim)
+!`test -f Meta/scratch/prayers.md && cat Meta/scratch/prayers.md || echo "(none saved yet — run /muslim tomorrow)"`
+
 ---
 Fill tomorrow's note (the TARGET DATE and Daily note path shown above) in TWO phases.
 
@@ -43,7 +46,7 @@ Do NOT invent tasks, events, dates, or habits. Use only my answers + the lists a
   ⚪ **21:00-22:00** Backup: finish unfinished tasks #other
   ```
 - Tags & emojis: `#study` 🔵 (study, reading, labs, reports, coding) · `#meal` 🟣 · `#gym` 🟣 · `#other` ⚪ (backup/catch-up/anything else).
-- Rules: Do NOT copy my calendar events into `blocks.md` (the script adds them). NEVER add prayer times or prayer blocks. Do NOT overlap calendar events (unless I said in Q1 to skip one). Keep 10 min between blocks. Stay inside my start/end hours from Q3.
+- Rules: Do NOT copy my calendar events into `blocks.md` (the script adds them). If saved prayer times above match TARGET DATE, leave a 15-min gap around each prayer time (do NOT put prayer blocks in `blocks.md`; `schedule.py` keeps them out of Google Calendar). Do NOT overlap calendar events (unless I said in Q1 to skip one). Keep 10 min between blocks. Stay inside my start/end hours from Q3.
 
 **STEP 2. Update Schedule & Focus** with the Bash tool (use the exact TARGET DATE from above):
 ```
@@ -52,7 +55,7 @@ python3 Meta/scripts/schedule.py <TARGET DATE> --blocks Meta/scratch/blocks.md
 If the output shows `IGNORED`, or a `CONFLICT` with a calendar event I did NOT skip in Q1, fix `Meta/scratch/blocks.md` with Write and run STEP 2 again.
 
 **STEP 3. Edit tomorrow's note** (Read it first so you have the latest content after Step 2):
-1. **Planned Day Schedule:** Fill inside `<!-- plan:begin -->` ... `<!-- plan:end -->` using plain bullets (`-`) — NO `- [ ]` checkboxes — grouped into `### Morning ☀️`, `### Afternoon ☀️`, `### Evening 🌆`, and `### Night 🌙`. Include calendar events with `@location` (from `gcal_prep.py tomorrow`), focus tasks with priority words, and any Q7 backup items marked `_(if not done)_` in Evening/Night. You may include prayer names as plain bullets only if the user asked, never as timed calendar events or checkboxes.
+1. **Planned Day Schedule:** Fill inside `<!-- plan:begin -->` ... `<!-- plan:end -->` using plain bullets (`-`) — NO `- [ ]` checkboxes — grouped into `### Morning ☀️`, `### Afternoon ☀️`, `### Evening 🌆`, and `### Night 🌙`. Include calendar events with `@location` (from `gcal_prep.py tomorrow`), any matching saved prayer times from `/muslim` (plain bullets like `- **HH:MM** 🕌 Fajr`), focus tasks with priority words, and any Q7 backup items marked `_(if not done)_` in Evening/Night.
 2. **Daily tasks:** Under `## ✅ Daily tasks` (above `**Due today or overdue**`), add ONLY the NEW tasks I gave in Q4 (do not duplicate existing open tasks). Format: `- [ ] text 📅 YYYY-MM-DD ⏫` (use `<TARGET DATE>` if I didn't give a due date; keep priority only if I gave one or clearly implied it). Never add habits as `- [ ]` tasks.
 3. **Habits:** Under `## ✅ Habits`, keep every habit as `- [ ]` (do NOT mark them `[x]`). For the habits I chose in Q6, append `(focus)` or my short note at the end of the line (e.g. `- [ ] 🚶 Walking (focus)`). Keep all habits under `## ✅ Habits` with no sub-headings so Tasks queries exclude them.
 4. **Notes & Productivity Feedback:** Under `## 💡 Notes & Productivity Feedback`, fill `- **Notes:**` only if I skipped a calendar event in Q1 or added an end-of-day backup block in Q7 (e.g. `Backup if daytime slips: 21:00-22:00 ...`).

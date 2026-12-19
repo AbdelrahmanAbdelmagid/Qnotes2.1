@@ -17,6 +17,7 @@ Settings > Community plugins, and check that "Tasks" is enabled.
   - `/gcal-plan` plans today around your calendar (`/gcal-plan tomorrow` or a date works too).
     It fills the note's **Schedule** (📌 calendar events + 🔵🟣⚪ planned blocks, sorted by time) and writes
     `Meta/gemini/<date>.md`, a file to paste into Gemini so it adds the planned blocks to Google Calendar.
+  - `/muslim` (fetches Cairo prayer times via local SearXNG MCP at `http://127.0.0.1:8000/mcp` and saves them to `Meta/scratch/prayers.md` for planning; `/muslim tomorrow` or a date works too).
   - `/today` / `/tomorrow` (interactive 7-question planner that fills Focus, Morning–Night plan, Schedule, new tasks, and focus habits).
   - `/week`, `/tasks`, `/add-task <text>`, `/review <what I did>`.
 - `qday` (terminal) syncs the calendar and refreshes today's Schedule without Claude. Obsidian's own

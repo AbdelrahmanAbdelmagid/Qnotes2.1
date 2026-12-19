@@ -253,7 +253,7 @@ cat <<EOM
 Done.
   1. Obsidian: "Open folder as vault" -> $VAULT
      Settings > Community plugins > turn off Restricted mode, then make sure "Tasks" is enabled.
-  2. Terminal:  qnotes      then  /today   /tomorrow   /gcal-plan   /week   /tasks   /review
+  2. Terminal:  qnotes      then  /muslim   /today   /tomorrow   /gcal-plan   /week   /tasks   /review
   3. Refresh a day's calendar without Claude:  qday   (or  qday tomorrow)
   4. Change habits any time:  bash install.sh --habits
 EOM

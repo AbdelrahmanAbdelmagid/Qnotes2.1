@@ -10,12 +10,14 @@
 - Reference/ Archive/ Attachments/   big or old, never read unless I name a file
 - Meta/calendar/upcoming.md     my calendar events (auto-synced, read-only)
 - Meta/scratch/blocks.md        where /gcal-plan blocks are written
+- Meta/scratch/prayers.md       Cairo prayer times saved by /muslim (read when planning)
 - Meta/                         everything else is templates and scripts, do not edit
 
 ## Tools (use these instead of searching)
 - python3 Meta/scripts/new_note.py day|week --print   create/open a note and show it
 - python3 Meta/scripts/tasks.py 40                    open tasks, soonest due first
 - python3 Meta/scripts/gcal_prep.py [date]            sync calendar, open that day's note
+- python3 Meta/scripts/prayer_times.py [date]         fetch Cairo prayer times via SearXNG MCP into Meta/scratch/prayers.md
 - python3 Meta/scripts/schedule.py <date> --blocks Meta/scratch/blocks.md
                                                       merge planner blocks + calendar into the note, write the Gemini file
 
@@ -30,5 +32,5 @@ Daily habits live under `## ✅ Habits` as plain `- [ ]` / `- [x]` checkboxes (e
 - Under `## ✅ Habits`, never add sub-headings (that would break the `heading does not include Habits` filter). When planning, keep habits `[ ]` and append `(focus)` if chosen; in `/review`, tick `[x]`. In weekly habit grid tables only change ⬜ to ✅.
 - The calendar export lists only my events. All other time is free.
 - Schedule tags: #study 🔵, #meal and #gym 🟣, #other ⚪. Calendar events are #fixed 📌.
-- Prayers are habits only. Never schedule prayer times as events.
+- If Meta/scratch/prayers.md matches the target date, leave a 15-min gap around each prayer time when planning and show them as plain bullets in Planned Day Schedule (do not add them to blocks.md / Google Calendar).
 - Weeks start on Saturday. Write math as $inline$ and $$display$$.
