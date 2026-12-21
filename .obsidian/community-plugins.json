@@ -1,4 +1,6 @@
 [
   "obsidian-tasks-plugin",
-  "beautitab"
+  "beautitab",
+  "obsidian-task-progress-bar",
+  "obsidian-day-planner"
 ]
