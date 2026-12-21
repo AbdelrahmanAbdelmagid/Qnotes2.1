@@ -46,7 +46,7 @@ Do NOT invent tasks, events, dates, or habits. Use only my answers + the lists a
   ⚪ **9:00 PM-10:00 PM** Backup: finish unfinished tasks #other
   ```
 - Tags & emojis: `#study` 🔵 (study, reading, labs, reports, coding) · `#meal` 🟣 · `#gym` 🟣 · `#other` ⚪ (backup/catch-up/anything else).
-- Rules: Do NOT copy my calendar events into `blocks.md` (the script adds them). If saved prayer times above match TARGET DATE, leave a 15-min gap around each prayer time (do NOT put prayer blocks in `blocks.md`; `schedule.py` keeps them out of Google Calendar). Do NOT overlap calendar events (unless I said in Q1 to skip one). Keep 10 min between blocks. Stay inside my start/end hours from Q3.
+- Rules: Do NOT copy my calendar events into `blocks.md` (the script adds them). Respect the current time printed by `gcal_prep.py` — do NOT schedule new blocks in the past. Respect my fixed work schedule from `Goals/Goals.md` (Sun–Wed) without asking for it, and do NOT schedule overlapping blocks. If saved prayer times above match TARGET DATE, leave a 15-min gap around each prayer time (do NOT put prayer blocks in `blocks.md`; `schedule.py` keeps them out of Google Calendar). Do NOT overlap calendar events (unless I said in Q1 to skip one). Keep 10 min between blocks. Stay inside my start/end hours from Q3.
 
 **STEP 2. Update Schedule & Focus** with the Bash tool (use the exact TARGET DATE from above):
 ```

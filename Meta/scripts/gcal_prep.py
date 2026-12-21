@@ -39,7 +39,7 @@ else:
 res = sc.build(d, None, gemini=False)
 now = dt.datetime.now()
 print(f"TARGET DATE: {d:%Y-%m-%d} ({d:%A})   <- use exactly this date in the commands below")
-print(f"Today is {now:%A %Y-%m-%d}, {now:%H:%M}.")
+print(f"Today is {now:%A %Y-%m-%d}, {now.strftime('%I:%M %p').lstrip('0')}.")
 print(f"Daily note: {res['path'].relative_to(nn.VAULT).as_posix()}")
 print(f"Calendar: {sync}")
 print("My calendar events on that day (these are ALL my events; any other time is free):")

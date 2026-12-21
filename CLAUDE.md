@@ -28,6 +28,7 @@ Daily habits live under `## ✅ Habits` as plain `- [ ]` / `- [x]` checkboxes (e
 
 ## Rules
 - Read a note before editing it. Make small edits. Never invent tasks, dates, events or habits.
+- Always display and talk about times in 12-hour format (e.g. `8:00 AM`, `4:00 PM`), except inside `Meta/scratch/blocks.md` if a script requires 24-hour `HH:MM`.
 - Never touch the ```tasks query blocks or the Schedule/Focus markers. In Planned Day Schedule use plain bullets (no `- [ ]` checkboxes).
 - Under `## ✅ Habits`, never add sub-headings (that would break the `heading does not include Habits` filter). When planning, keep habits `[ ]` and append `(focus)` if chosen; in `/review`, tick `[x]`. In weekly habit grid tables only change ⬜ to ✅.
 - The calendar export lists only my events. All other time is free.
